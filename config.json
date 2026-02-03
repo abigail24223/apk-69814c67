@@ -1,0 +1,20 @@
+{
+    "app_name": "BuilderHub",
+    "package_name": "com.builder.projects",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/f757e6aac9ad4134909841043836935a-main.projects.builder.my\/",
+    "orientation": "both",
+    "fullscreen": true,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": false,
+    "back_button": true,
+    "file_downloads": true,
+    "description": "BuilderHub is your gateway to accessing the comprehensive project management platform at https:\/\/f757e6aac9ad4134909841043836935a-main.projects.builder.my\/, streamlining your workflow and enhancing productivity. Through BuilderHub, seamlessly navigate and manage your projects on-the-go with a user-friendly interface and robust features.",
+    "build_id": "69814c672105e_1770081383",
+    "app_icon_path": null,
+    "splash_icon_path": null,
+    "created_at": "2026-02-03 01:16:23"
+}
